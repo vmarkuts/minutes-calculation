@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Call Credit Calculator Intervals</title>
+<title>Call Credit Calculator Simple</title>
 <style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;max-width:736px;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
 </head>
 <body>
-<iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="Call Credit Calculator Intervals" srcdoc="&lt;!doctype html&gt;
+<iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="Call Credit Calculator Simple" srcdoc="&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot;&gt;
 &lt;head&gt;
 &lt;meta charset=&quot;utf-8&quot;&gt;
 &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
 &lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
 &lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
-&lt;title&gt;Call Credit Calculator Intervals&lt;/title&gt;
+&lt;title&gt;Call Credit Calculator Simple&lt;/title&gt;
 &lt;style&gt;:root {
   color-scheme: light dark;
   background-color: var(--background) !important;
@@ -813,148 +813,126 @@ svg {
 html&gt;body{padding:0}&lt;/style&gt;
 &lt;/head&gt;
 &lt;body&gt;
-&lt;div id=&quot;leel-credit-interval-calculator&quot;&gt;
+&lt;div id=&quot;leel-simple-credit-calculator&quot;&gt;
   &lt;div class=&quot;viz-row&quot; aria-label=&quot;Credit rates&quot;&gt;
     &lt;span class=&quot;viz-badge&quot;&gt;Audio: 1 credit / person / min&lt;/span&gt;
     &lt;span class=&quot;viz-badge&quot;&gt;HD video: 4 credits / person / min&lt;/span&gt;
   &lt;/div&gt;
 
-  &lt;div class=&quot;viz-controls&quot; aria-label=&quot;Billing controls&quot;&gt;
-    &lt;label class=&quot;form-label&quot; for=&quot;lcci-call-type&quot;&gt;
+  &lt;div class=&quot;viz-controls&quot; aria-label=&quot;Call scenario controls&quot;&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;lcsc-call-type&quot;&gt;
       Billing case
-      &lt;select class=&quot;form-select&quot; id=&quot;lcci-call-type&quot;&gt;
+      &lt;select class=&quot;form-select&quot; id=&quot;lcsc-call-type&quot;&gt;
         &lt;option value=&quot;family&quot;&gt;Family call - shared&lt;/option&gt;
         &lt;option value=&quot;external&quot;&gt;Outside family - caller pays&lt;/option&gt;
       &lt;/select&gt;
     &lt;/label&gt;
 
-    &lt;label class=&quot;form-label&quot; for=&quot;lcci-invited-children&quot; id=&quot;lcci-invited-wrap&quot;&gt;
-      Children invited
-      &lt;input class=&quot;form-control&quot; id=&quot;lcci-invited-children&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;6&quot; step=&quot;1&quot; value=&quot;5&quot;&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;lcsc-duration&quot;&gt;
+      Duration: &lt;span id=&quot;lcsc-duration-value&quot;&gt;10 min&lt;/span&gt;
+      &lt;input class=&quot;form-range&quot; id=&quot;lcsc-duration&quot; type=&quot;range&quot; min=&quot;1&quot; max=&quot;60&quot; step=&quot;1&quot; value=&quot;10&quot;&gt;
     &lt;/label&gt;
   &lt;/div&gt;
 
-  &lt;div class=&quot;viz-controls&quot; id=&quot;lcci-credit-inputs&quot; aria-label=&quot;Credits available before the call&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;lcsc-participant-stack&quot; aria-label=&quot;People on the call&quot;&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;lcsc-children&quot;&gt;
+      Children on the call: &lt;span id=&quot;lcsc-children-value&quot;&gt;3&lt;/span&gt;
+      &lt;input class=&quot;form-range&quot; id=&quot;lcsc-children&quot; type=&quot;range&quot; min=&quot;1&quot; max=&quot;6&quot; step=&quot;1&quot; value=&quot;3&quot;&gt;
+    &lt;/label&gt;
 
-  &lt;div class=&quot;viz-row lcci-section-heading&quot;&gt;
-    &lt;span&gt;Call phases&lt;/span&gt;
-    &lt;button class=&quot;btn&quot; id=&quot;lcci-add-phase&quot; type=&quot;button&quot;&gt;
-      &lt;i data-lucide=&quot;plus&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
-      Add phase
-    &lt;/button&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;lcsc-parents&quot;&gt;
+      Parents on the call: &lt;span id=&quot;lcsc-parents-value&quot;&gt;1&lt;/span&gt;
+      &lt;input class=&quot;form-range&quot; id=&quot;lcsc-parents&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;4&quot; step=&quot;1&quot; value=&quot;1&quot;&gt;
+    &lt;/label&gt;
   &lt;/div&gt;
 
-  &lt;div id=&quot;lcci-phases&quot; aria-label=&quot;Call phases&quot;&gt;&lt;/div&gt;
+  &lt;label class=&quot;form-label lcsc-video-control&quot; for=&quot;lcsc-video-hosts&quot;&gt;
+    People on HD video: &lt;span id=&quot;lcsc-video-hosts-value&quot;&gt;1&lt;/span&gt;
+    &lt;input class=&quot;form-range&quot; id=&quot;lcsc-video-hosts&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;4&quot; step=&quot;1&quot; value=&quot;1&quot;&gt;
+  &lt;/label&gt;
+
+  &lt;div class=&quot;viz-controls&quot; id=&quot;lcsc-credit-inputs&quot; aria-label=&quot;Credits available before the call&quot;&gt;&lt;/div&gt;
 
   &lt;div class=&quot;viz-grid&quot; aria-live=&quot;polite&quot;&gt;
     &lt;div class=&quot;card viz-stat&quot;&gt;
       &lt;div class=&quot;text-muted&quot;&gt;Credits used&lt;/div&gt;
-      &lt;div class=&quot;viz-stat-value&quot; id=&quot;lcci-total-used&quot;&gt;80&lt;/div&gt;
-      &lt;div class=&quot;text-small&quot; id=&quot;lcci-usage-context&quot;&gt;Across 2 call phases&lt;/div&gt;
+      &lt;div class=&quot;viz-stat-value&quot; id=&quot;lcsc-total-used&quot;&gt;130&lt;/div&gt;
+      &lt;div class=&quot;text-small&quot; id=&quot;lcsc-usage-context&quot;&gt;13 credits per call minute&lt;/div&gt;
     &lt;/div&gt;
     &lt;div class=&quot;card viz-stat&quot;&gt;
       &lt;div class=&quot;text-muted&quot;&gt;Call duration&lt;/div&gt;
-      &lt;div class=&quot;viz-stat-value&quot; id=&quot;lcci-actual-duration&quot;&gt;12:00&lt;/div&gt;
-      &lt;div class=&quot;text-small&quot; id=&quot;lcci-duration-context&quot;&gt;Full requested duration&lt;/div&gt;
+      &lt;div class=&quot;viz-stat-value&quot; id=&quot;lcsc-actual-duration&quot;&gt;10:00&lt;/div&gt;
+      &lt;div class=&quot;text-small&quot; id=&quot;lcsc-duration-context&quot;&gt;Full requested duration&lt;/div&gt;
     &lt;/div&gt;
     &lt;div class=&quot;card viz-stat&quot;&gt;
       &lt;div class=&quot;text-muted&quot;&gt;Who pays&lt;/div&gt;
-      &lt;div class=&quot;viz-stat-value&quot; id=&quot;lcci-payer-count&quot;&gt;2 children&lt;/div&gt;
-      &lt;div class=&quot;text-small&quot; id=&quot;lcci-split-context&quot;&gt;Fixed by credits available before the call&lt;/div&gt;
+      &lt;div class=&quot;viz-stat-value&quot; id=&quot;lcsc-payer-count&quot;&gt;2 children&lt;/div&gt;
+      &lt;div class=&quot;text-small&quot; id=&quot;lcsc-split-context&quot;&gt;Split by credits available before the call&lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
 
-  &lt;div class=&quot;lcci-detail text-small&quot; id=&quot;lcci-detail&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;lcsc-detail text-small&quot; id=&quot;lcsc-detail&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
 
-  &lt;div class=&quot;lcci-chart&quot; role=&quot;img&quot; id=&quot;lcci-allocation-chart&quot; aria-label=&quot;Credit charge allocation&quot;&gt;
-    &lt;div class=&quot;lcci-bar&quot; id=&quot;lcci-allocation-bar&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;lcsc-chart&quot; role=&quot;img&quot; id=&quot;lcsc-allocation-chart&quot; aria-label=&quot;Credit charge allocation&quot;&gt;
+    &lt;div class=&quot;lcsc-bar&quot; id=&quot;lcsc-allocation-bar&quot;&gt;&lt;/div&gt;
   &lt;/div&gt;
 
   &lt;div class=&quot;table-responsive&quot;&gt;
     &lt;table class=&quot;table table-sm&quot;&gt;
       &lt;thead&gt;
         &lt;tr&gt;
-          &lt;th scope=&quot;col&quot; id=&quot;lcci-person-header&quot;&gt;Invited child&lt;/th&gt;
+          &lt;th scope=&quot;col&quot; id=&quot;lcsc-person-header&quot;&gt;Child&lt;/th&gt;
           &lt;th scope=&quot;col&quot; class=&quot;text-end&quot;&gt;Credits before&lt;/th&gt;
           &lt;th scope=&quot;col&quot; class=&quot;text-end&quot;&gt;Share&lt;/th&gt;
           &lt;th scope=&quot;col&quot; class=&quot;text-end&quot;&gt;Credits used&lt;/th&gt;
           &lt;th scope=&quot;col&quot; class=&quot;text-end&quot;&gt;Credits left&lt;/th&gt;
         &lt;/tr&gt;
       &lt;/thead&gt;
-      &lt;tbody id=&quot;lcci-results-body&quot;&gt;&lt;/tbody&gt;
+      &lt;tbody id=&quot;lcsc-results-body&quot;&gt;&lt;/tbody&gt;
     &lt;/table&gt;
   &lt;/div&gt;
 
-  &lt;div class=&quot;text-destructive&quot; id=&quot;lcci-blocked&quot; role=&quot;status&quot; hidden&gt;Call blocked: no invited child has credits.&lt;/div&gt;
+  &lt;div class=&quot;text-destructive&quot; id=&quot;lcsc-blocked&quot; role=&quot;status&quot; hidden&gt;Call blocked: no child has credits.&lt;/div&gt;
 &lt;/div&gt;
 
 &lt;style&gt;
-  #leel-credit-interval-calculator {
+  #leel-simple-credit-calculator {
     display: grid;
     gap: 16px;
     color: var(--foreground);
   }
 
-  #leel-credit-interval-calculator [hidden] {
+  #leel-simple-credit-calculator [hidden] {
     display: none !important;
   }
 
-  #leel-credit-interval-calculator .form-label {
+  #leel-simple-credit-calculator .form-label {
     min-width: min(100%, 210px);
+  }
+
+  #leel-simple-credit-calculator .viz-controls .form-label {
     flex: 1 1 210px;
   }
 
-  #leel-credit-interval-calculator .lcci-section-heading {
-    justify-content: space-between;
-    font-weight: 500;
-  }
-
-  #leel-credit-interval-calculator .lcci-phase {
+  #leel-simple-credit-calculator .lcsc-participant-stack {
     display: grid;
     gap: 12px;
-    padding: 16px 0;
-    border-top: 1px solid var(--border);
   }
 
-  #leel-credit-interval-calculator .lcci-phase:last-child {
-    border-bottom: 1px solid var(--border);
+  #leel-simple-credit-calculator .lcsc-video-control {
+    width: 100%;
   }
 
-  #leel-credit-interval-calculator .lcci-phase-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    font-weight: 500;
-  }
-
-  #leel-credit-interval-calculator .lcci-phase-fields {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
-
-  #leel-credit-interval-calculator .lcci-phase-column {
-    display: grid;
-    align-content: start;
-    gap: 12px;
-  }
-
-  #leel-credit-interval-calculator .lcci-phase-column .form-label {
-    min-width: 0;
-  }
-
-  #leel-credit-interval-calculator .lcci-phase-summary,
-  #leel-credit-interval-calculator .lcci-detail {
+  #leel-simple-credit-calculator .lcsc-detail {
     color: var(--muted-foreground);
   }
 
-  #leel-credit-interval-calculator .lcci-chart {
+  #leel-simple-credit-calculator .lcsc-chart {
     display: grid;
     gap: 8px;
   }
 
-  #leel-credit-interval-calculator .lcci-bar {
+  #leel-simple-credit-calculator .lcsc-bar {
     display: flex;
     min-height: 42px;
     overflow: hidden;
@@ -962,7 +940,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     border-radius: 10px;
   }
 
-  #leel-credit-interval-calculator .lcci-segment {
+  #leel-simple-credit-calculator .lcsc-segment {
     min-width: 0;
     display: flex;
     align-items: center;
@@ -971,32 +949,28 @@ html&gt;body{padding:0}&lt;/style&gt;
     transition: flex-basis 220ms ease;
   }
 
-  #leel-credit-interval-calculator .lcci-segment span {
+  #leel-simple-credit-calculator .lcsc-segment span {
     overflow: hidden;
     padding: 0 8px;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
 
-  #leel-credit-interval-calculator .lcci-series-1 { background: color-mix(in srgb, var(--viz-series-1) 38%, transparent); }
-  #leel-credit-interval-calculator .lcci-series-2 { background: color-mix(in srgb, var(--viz-series-2) 38%, transparent); }
-  #leel-credit-interval-calculator .lcci-series-3 { background: color-mix(in srgb, var(--viz-series-3) 38%, transparent); }
-  #leel-credit-interval-calculator .lcci-series-4 { background: color-mix(in srgb, var(--viz-series-4) 38%, transparent); }
-  #leel-credit-interval-calculator .lcci-series-5 { background: color-mix(in srgb, var(--viz-series-5) 38%, transparent); }
-  #leel-credit-interval-calculator .lcci-series-6 { background: color-mix(in srgb, var(--viz-series-6) 38%, transparent); }
+  #leel-simple-credit-calculator .lcsc-series-1 { background: color-mix(in srgb, var(--viz-series-1) 38%, transparent); }
+  #leel-simple-credit-calculator .lcsc-series-2 { background: color-mix(in srgb, var(--viz-series-2) 38%, transparent); }
+  #leel-simple-credit-calculator .lcsc-series-3 { background: color-mix(in srgb, var(--viz-series-3) 38%, transparent); }
+  #leel-simple-credit-calculator .lcsc-series-4 { background: color-mix(in srgb, var(--viz-series-4) 38%, transparent); }
+  #leel-simple-credit-calculator .lcsc-series-5 { background: color-mix(in srgb, var(--viz-series-5) 38%, transparent); }
+  #leel-simple-credit-calculator .lcsc-series-6 { background: color-mix(in srgb, var(--viz-series-6) 38%, transparent); }
 
   @media (prefers-reduced-motion: reduce) {
-    #leel-credit-interval-calculator .lcci-segment {
+    #leel-simple-credit-calculator .lcsc-segment {
       transition: none;
     }
   }
 
-  @media (max-width: 520px) {
-    #leel-credit-interval-calculator .lcci-phase-fields {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
-    #leel-credit-interval-calculator .lcci-segment span {
+  @media (max-width: 480px) {
+    #leel-simple-credit-calculator .lcsc-segment span {
       padding: 0 4px;
     }
   }
@@ -1004,21 +978,17 @@ html&gt;body{padding:0}&lt;/style&gt;
 
 &lt;script&gt;
   (() =&gt; {
-    const root = document.getElementById(&#x27;leel-credit-interval-calculator&#x27;);
-    const callType = root.querySelector(&#x27;#lcci-call-type&#x27;);
-    const invitedChildrenInput = root.querySelector(&#x27;#lcci-invited-children&#x27;);
-    const invitedWrap = root.querySelector(&#x27;#lcci-invited-wrap&#x27;);
-    const creditInputsRoot = root.querySelector(&#x27;#lcci-credit-inputs&#x27;);
-    const phasesRoot = root.querySelector(&#x27;#lcci-phases&#x27;);
-    const addPhaseButton = root.querySelector(&#x27;#lcci-add-phase&#x27;);
+    const root = document.getElementById(&#x27;leel-simple-credit-calculator&#x27;);
+    const callType = root.querySelector(&#x27;#lcsc-call-type&#x27;);
+    const duration = root.querySelector(&#x27;#lcsc-duration&#x27;);
+    const childrenInput = root.querySelector(&#x27;#lcsc-children&#x27;);
+    const parentsInput = root.querySelector(&#x27;#lcsc-parents&#x27;);
+    const videoHosts = root.querySelector(&#x27;#lcsc-video-hosts&#x27;);
+    const creditInputsRoot = root.querySelector(&#x27;#lcsc-credit-inputs&#x27;);
     const names = [&#x27;Child A&#x27;, &#x27;Child B&#x27;, &#x27;Child C&#x27;, &#x27;Child D&#x27;, &#x27;Child E&#x27;, &#x27;Child F&#x27;];
     const formatter = new Intl.NumberFormat(&#x27;en-US&#x27;, { maximumFractionDigits: 2 });
     const familyCredits = [100, 50, 0, 0, 0, 0];
     let callerCredits = 100;
-    let phases = [
-      { minutes: 8, children: 2, parents: 1, video: 1 },
-      { minutes: 4, children: 1, parents: 1, video: 0 }
-    ];
 
     const clampNumber = (value, min, max) =&gt; {
       const parsed = Number(value);
@@ -1066,11 +1036,11 @@ html&gt;body{padding:0}&lt;/style&gt;
 
     const createCreditField = (labelText, value, attributes) =&gt; {
       const label = document.createElement(&#x27;label&#x27;);
-      label.className = &#x27;form-label&#x27;;
       const input = document.createElement(&#x27;input&#x27;);
       const id = attributes.creditIndex !== undefined
-        ? `lcci-credit-${attributes.creditIndex}`
-        : &#x27;lcci-caller-credit&#x27;;
+        ? `lcsc-credit-${attributes.creditIndex}`
+        : &#x27;lcsc-caller-credit&#x27;;
+      label.className = &#x27;form-label&#x27;;
       label.htmlFor = id;
       input.className = &#x27;form-control&#x27;;
       input.id = id;
@@ -1089,11 +1059,9 @@ html&gt;body{padding:0}&lt;/style&gt;
     const buildCreditInputs = () =&gt; {
       captureCredits();
       creditInputsRoot.replaceChildren();
-      const isFamily = callType.value === &#x27;family&#x27;;
-      if (isFamily) {
-        const invitedCount = clampNumber(invitedChildrenInput.value, 1, 6);
-        invitedChildrenInput.value = String(invitedCount);
-        for (let index = 0; index &lt; invitedCount; index += 1) {
+      if (callType.value === &#x27;family&#x27;) {
+        const childCount = clampNumber(childrenInput.value, 1, 6);
+        for (let index = 0; index &lt; childCount; index += 1) {
           creditInputsRoot.appendChild(createCreditField(
             `${names[index]} available credits`,
             familyCredits[index],
@@ -1109,109 +1077,28 @@ html&gt;body{padding:0}&lt;/style&gt;
       }
     };
 
-    const createPhaseField = (phaseIndex, field, labelText, value, min, max) =&gt; {
-      const label = document.createElement(&#x27;label&#x27;);
-      const id = `lcci-phase-${phaseIndex}-${field}`;
-      label.className = &#x27;form-label&#x27;;
-      label.htmlFor = id;
-      const input = document.createElement(&#x27;input&#x27;);
-      input.className = &#x27;form-control&#x27;;
-      input.id = id;
-      input.type = &#x27;number&#x27;;
-      input.min = String(min);
-      input.max = String(max);
-      input.step = &#x27;1&#x27;;
-      input.value = String(value);
-      input.dataset.phaseIndex = String(phaseIndex);
-      input.dataset.phaseField = field;
-      label.append(document.createTextNode(labelText), input);
-      return label;
-    };
-
-    const capturePhases = () =&gt; {
-      root.querySelectorAll(&#x27;[data-phase-field]&#x27;).forEach((input) =&gt; {
-        const index = Number(input.dataset.phaseIndex);
-        if (!phases[index]) return;
-        phases[index][input.dataset.phaseField] = Number(input.value);
-      });
-    };
-
-    const buildPhases = () =&gt; {
-      phasesRoot.replaceChildren();
-      const isFamily = callType.value === &#x27;family&#x27;;
-      const maxChildren = isFamily ? clampNumber(invitedChildrenInput.value, 1, 6) : 6;
-      phases.forEach((phase, index) =&gt; {
-        const section = document.createElement(&#x27;section&#x27;);
-        section.className = &#x27;lcci-phase&#x27;;
-
-        const heading = document.createElement(&#x27;div&#x27;);
-        heading.className = &#x27;lcci-phase-heading&#x27;;
-        const label = document.createElement(&#x27;span&#x27;);
-        label.textContent = `Phase ${index + 1}`;
-        heading.appendChild(label);
-        if (phases.length &gt; 1) {
-          const remove = document.createElement(&#x27;button&#x27;);
-          remove.className = &#x27;btn btn-ghost&#x27;;
-          remove.type = &#x27;button&#x27;;
-          remove.dataset.removePhase = String(index);
-          remove.textContent = &#x27;Remove&#x27;;
-          heading.appendChild(remove);
-        }
-
-        const fields = document.createElement(&#x27;div&#x27;);
-        fields.className = &#x27;lcci-phase-fields&#x27;;
-        const timing = document.createElement(&#x27;div&#x27;);
-        timing.className = &#x27;lcci-phase-column&#x27;;
-        timing.append(
-          createPhaseField(index, &#x27;minutes&#x27;, &#x27;Duration (minutes)&#x27;, phase.minutes, 1, 60),
-          createPhaseField(index, &#x27;video&#x27;, &#x27;People on HD video&#x27;, phase.video, 0, maxChildren + 4)
-        );
-        const attendance = document.createElement(&#x27;div&#x27;);
-        attendance.className = &#x27;lcci-phase-column&#x27;;
-        attendance.append(
-          createPhaseField(index, &#x27;children&#x27;, &#x27;Connected children&#x27;, phase.children, 0, maxChildren),
-          createPhaseField(index, &#x27;parents&#x27;, &#x27;Connected parents&#x27;, phase.parents, 0, 4)
-        );
-        fields.append(timing, attendance);
-
-        const summary = document.createElement(&#x27;div&#x27;);
-        summary.className = &#x27;lcci-phase-summary text-small&#x27;;
-        summary.dataset.phaseSummary = String(index);
-        section.append(heading, fields, summary);
-        phasesRoot.appendChild(section);
-      });
-      addPhaseButton.disabled = phases.length &gt;= 6;
-    };
-
-    const readAndNormalisePhase = (index, invitedCount) =&gt; {
-      const getInput = (field) =&gt; root.querySelector(`[data-phase-index=&quot;${index}&quot;][data-phase-field=&quot;${field}&quot;]`);
-      const minutesInput = getInput(&#x27;minutes&#x27;);
-      const childrenInput = getInput(&#x27;children&#x27;);
-      const parentsInput = getInput(&#x27;parents&#x27;);
-      const videoInput = getInput(&#x27;video&#x27;);
-      const maxChildren = callType.value === &#x27;family&#x27; ? invitedCount : 6;
-      const minutes = clampNumber(minutesInput.value, 1, 60);
-      let children = clampNumber(childrenInput.value, 0, maxChildren);
-      let parents = clampNumber(parentsInput.value, 0, 4);
-      if (children + parents === 0) children = 1;
-      const connected = children + parents;
-      const video = clampNumber(videoInput.value, 0, connected);
-      minutesInput.value = String(minutes);
-      childrenInput.max = String(maxChildren);
-      childrenInput.value = String(children);
-      parentsInput.value = String(parents);
-      videoInput.max = String(connected);
-      videoInput.value = String(video);
-      phases[index] = { minutes, children, parents, video };
-      return { minutes, children, parents, video, connected };
-    };
-
-    const calculate = () =&gt; {
+    const render = () =&gt; {
       captureCredits();
       const isFamily = callType.value === &#x27;family&#x27;;
-      const invitedCount = isFamily ? clampNumber(invitedChildrenInput.value, 1, 6) : 1;
+      const requestedMinutes = clampNumber(duration.value, 1, 60);
+      const childCount = clampNumber(childrenInput.value, 1, 6);
+      const parentCount = clampNumber(parentsInput.value, 0, 4);
+      const connected = childCount + parentCount;
+      videoHosts.max = String(connected);
+      const video = clampNumber(videoHosts.value, 0, connected);
+      const rate = calculateRate(connected, video);
+
+      duration.value = String(requestedMinutes);
+      childrenInput.value = String(childCount);
+      parentsInput.value = String(parentCount);
+      videoHosts.value = String(video);
+      root.querySelector(&#x27;#lcsc-duration-value&#x27;).textContent = `${requestedMinutes} min`;
+      root.querySelector(&#x27;#lcsc-children-value&#x27;).textContent = String(childCount);
+      root.querySelector(&#x27;#lcsc-parents-value&#x27;).textContent = String(parentCount);
+      root.querySelector(&#x27;#lcsc-video-hosts-value&#x27;).textContent = String(video);
+
       const payers = isFamily
-        ? familyCredits.slice(0, invitedCount).map((credits, index) =&gt; ({
+        ? familyCredits.slice(0, childCount).map((credits, index) =&gt; ({
             name: names[index],
             quotaSeconds: Math.round(clampNumber(credits, 0, 100000) * 60),
             basisPoints: 0,
@@ -1225,38 +1112,10 @@ html&gt;body{padding:0}&lt;/style&gt;
           }];
 
       const totalQuotaSeconds = payers.reduce((sum, payer) =&gt; sum + payer.quotaSeconds, 0);
-      let remainingQuotaSeconds = totalQuotaSeconds;
-      let remainingCallSeconds = 3600;
-      let totalRequestedSeconds = 0;
-      let totalActualSeconds = 0;
-      let totalStandardSeconds = 0;
-      let stopped = totalQuotaSeconds === 0;
-      let stoppedPhase = null;
-
-      const phaseResults = phases.map((phase, index) =&gt; {
-        const normalised = readAndNormalisePhase(index, invitedCount);
-        const requestedSeconds = Math.round(normalised.minutes * 60);
-        const rate = calculateRate(normalised.connected, normalised.video);
-        totalRequestedSeconds += requestedSeconds;
-        let actualSeconds = 0;
-        if (!stopped &amp;&amp; remainingCallSeconds &gt; 0) {
-          actualSeconds = Math.min(
-            requestedSeconds,
-            Math.floor(remainingQuotaSeconds / rate),
-            remainingCallSeconds
-          );
-        }
-        const standardSeconds = actualSeconds * rate;
-        remainingQuotaSeconds -= standardSeconds;
-        remainingCallSeconds -= actualSeconds;
-        totalActualSeconds += actualSeconds;
-        totalStandardSeconds += standardSeconds;
-        if (actualSeconds &lt; requestedSeconds &amp;&amp; stoppedPhase === null) {
-          stoppedPhase = index + 1;
-          stopped = true;
-        }
-        return { ...normalised, requestedSeconds, actualSeconds, standardSeconds, rate };
-      });
+      const requestedSeconds = Math.round(requestedMinutes * 60);
+      const quotaLimitedSeconds = totalQuotaSeconds &gt; 0 ? Math.floor(totalQuotaSeconds / rate) : 0;
+      const actualSeconds = Math.min(requestedSeconds, quotaLimitedSeconds, 3600);
+      const standardSeconds = actualSeconds * rate;
 
       if (totalQuotaSeconds &gt; 0) {
         payers.forEach((payer) =&gt; {
@@ -1264,45 +1123,38 @@ html&gt;body{padding:0}&lt;/style&gt;
             (payer.quotaSeconds * 10000 + Math.floor(totalQuotaSeconds / 2)) / totalQuotaSeconds
           );
           payer.chargedSeconds = payer.basisPoints &gt; 0
-            ? Math.floor((payer.basisPoints * totalStandardSeconds + 5000) / 10000)
+            ? Math.floor((payer.basisPoints * standardSeconds + 5000) / 10000)
             : 0;
         });
       }
 
       const chargedTotalSeconds = payers.reduce((sum, payer) =&gt; sum + payer.chargedSeconds, 0);
       const activePayers = payers.filter((payer) =&gt; payer.basisPoints &gt; 0);
+      const isLimited = actualSeconds &lt; requestedSeconds &amp;&amp; totalQuotaSeconds &gt; 0;
       const isBlocked = totalQuotaSeconds === 0;
-      const isLimited = totalActualSeconds &lt; totalRequestedSeconds;
 
-      phaseResults.forEach((phase, index) =&gt; {
-        const videoLabel = phase.video === 0
-          ? &#x27;audio only&#x27;
-          : `${plural(phase.video, &#x27;person&#x27;, &#x27;people&#x27;)} on HD video`;
-        const summary = root.querySelector(`[data-phase-summary=&quot;${index}&quot;]`);
-        const stoppedLabel = phase.actualSeconds &lt; phase.requestedSeconds ? &#x27; · stopped early&#x27; : &#x27;&#x27;;
-        summary.textContent =
-          `${plural(phase.children, &#x27;child&#x27;, &#x27;children&#x27;)} + ${plural(phase.parents, &#x27;parent&#x27;, &#x27;parents&#x27;)} connected · ${videoLabel} · ${phase.rate} credits/min · ${formatDuration(phase.actualSeconds)} billed${stoppedLabel}`;
-      });
-
-      root.querySelector(&#x27;#lcci-total-used&#x27;).textContent = formatCredits(chargedTotalSeconds);
-      root.querySelector(&#x27;#lcci-usage-context&#x27;).textContent = `Across ${plural(phases.length, &#x27;call phase&#x27;, &#x27;call phases&#x27;)}`;
-      root.querySelector(&#x27;#lcci-actual-duration&#x27;).textContent = formatDuration(totalActualSeconds);
-      root.querySelector(&#x27;#lcci-duration-context&#x27;).textContent = isBlocked
+      root.querySelector(&#x27;#lcsc-total-used&#x27;).textContent = formatCredits(chargedTotalSeconds);
+      root.querySelector(&#x27;#lcsc-usage-context&#x27;).textContent = `${rate} credits per call minute`;
+      root.querySelector(&#x27;#lcsc-actual-duration&#x27;).textContent = formatDuration(actualSeconds);
+      root.querySelector(&#x27;#lcsc-duration-context&#x27;).textContent = isBlocked
         ? &#x27;Cannot start&#x27;
         : isLimited
-          ? `Stops during phase ${stoppedPhase}`
+          ? `Stops before the requested ${formatDuration(requestedSeconds)}`
           : &#x27;Full requested duration&#x27;;
-      root.querySelector(&#x27;#lcci-payer-count&#x27;).textContent = isFamily
+      root.querySelector(&#x27;#lcsc-payer-count&#x27;).textContent = isFamily
         ? plural(activePayers.length, &#x27;child&#x27;, &#x27;children&#x27;)
         : &#x27;Caller&#x27;;
-      root.querySelector(&#x27;#lcci-split-context&#x27;).textContent = isFamily
-        ? &#x27;Fixed by credits available before the call&#x27;
+      root.querySelector(&#x27;#lcsc-split-context&#x27;).textContent = isFamily
+        ? &#x27;Split by credits available before the call&#x27;
         : &#x27;Caller covers the full call&#x27;;
-      root.querySelector(&#x27;#lcci-detail&#x27;).textContent = isFamily
-        ? `${plural(invitedCount, &#x27;child&#x27;, &#x27;children&#x27;)} invited · ${plural(activePayers.length, &#x27;child has&#x27;, &#x27;children have&#x27;)} credits · ${formatDuration(totalRequestedSeconds)} requested`
-        : `Outside-family call · ${formatDuration(totalRequestedSeconds)} requested`;
 
-      const tbody = root.querySelector(&#x27;#lcci-results-body&#x27;);
+      const videoLabel = video === 0
+        ? &#x27;audio only&#x27;
+        : `${plural(video, &#x27;person&#x27;, &#x27;people&#x27;)} on HD video`;
+      root.querySelector(&#x27;#lcsc-detail&#x27;).textContent =
+        `${plural(childCount, &#x27;child&#x27;, &#x27;children&#x27;)} + ${plural(parentCount, &#x27;parent&#x27;, &#x27;parents&#x27;)} connected · ${videoLabel} · ${rate} credits/min · ${formatDuration(actualSeconds)} billed`;
+
+      const tbody = root.querySelector(&#x27;#lcsc-results-body&#x27;);
       tbody.replaceChildren();
       payers.forEach((payer) =&gt; {
         const row = document.createElement(&#x27;tr&#x27;);
@@ -1316,13 +1168,13 @@ html&gt;body{padding:0}&lt;/style&gt;
         tbody.appendChild(row);
       });
 
-      const bar = root.querySelector(&#x27;#lcci-allocation-bar&#x27;);
+      const bar = root.querySelector(&#x27;#lcsc-allocation-bar&#x27;);
       bar.replaceChildren();
       payers.forEach((payer, index) =&gt; {
         if (payer.chargedSeconds &lt;= 0 || chargedTotalSeconds &lt;= 0) return;
         const segment = document.createElement(&#x27;div&#x27;);
         const percent = payer.chargedSeconds / chargedTotalSeconds * 100;
-        segment.className = `lcci-segment lcci-series-${index + 1}`;
+        segment.className = `lcsc-segment lcsc-series-${index + 1}`;
         segment.style.flexBasis = `${percent}%`;
         segment.setAttribute(&#x27;aria-label&#x27;, `${payer.name}: ${formatCredits(payer.chargedSeconds)} credits`);
         const label = document.createElement(&#x27;span&#x27;);
@@ -1333,67 +1185,37 @@ html&gt;body{padding:0}&lt;/style&gt;
         bar.appendChild(segment);
       });
 
-      root.querySelector(&#x27;#lcci-person-header&#x27;).textContent = isFamily ? &#x27;Invited child&#x27; : &#x27;Payer&#x27;;
-      root.querySelector(&#x27;#lcci-allocation-chart&#x27;).setAttribute(
+      root.querySelector(&#x27;#lcsc-person-header&#x27;).textContent = isFamily ? &#x27;Child&#x27; : &#x27;Payer&#x27;;
+      root.querySelector(&#x27;#lcsc-allocation-chart&#x27;).setAttribute(
         &#x27;aria-label&#x27;,
         isBlocked
           ? &#x27;No credit charge because the call is blocked&#x27;
           : `Credit charge allocation: ${payers.map((payer) =&gt; `${payer.name} ${formatCredits(payer.chargedSeconds)} credits`).join(&#x27;, &#x27;)}`
       );
-      root.querySelector(&#x27;#lcci-blocked&#x27;).textContent = isFamily
-        ? &#x27;Call blocked: no invited child has credits.&#x27;
+      root.querySelector(&#x27;#lcsc-blocked&#x27;).textContent = isFamily
+        ? &#x27;Call blocked: no child has credits.&#x27;
         : &#x27;Call blocked: the caller has no credits.&#x27;;
-      root.querySelector(&#x27;#lcci-blocked&#x27;).hidden = !isBlocked;
+      root.querySelector(&#x27;#lcsc-blocked&#x27;).hidden = !isBlocked;
     };
 
     callType.addEventListener(&#x27;change&#x27;, () =&gt; {
-      captureCredits();
-      capturePhases();
-      invitedWrap.hidden = callType.value !== &#x27;family&#x27;;
       buildCreditInputs();
-      buildPhases();
-      calculate();
+      render();
     });
 
-    invitedChildrenInput.addEventListener(&#x27;change&#x27;, () =&gt; {
-      captureCredits();
-      capturePhases();
-      invitedChildrenInput.value = String(clampNumber(invitedChildrenInput.value, 1, 6));
+    duration.addEventListener(&#x27;input&#x27;, render);
+    parentsInput.addEventListener(&#x27;input&#x27;, render);
+    videoHosts.addEventListener(&#x27;input&#x27;, render);
+    childrenInput.addEventListener(&#x27;input&#x27;, () =&gt; {
       buildCreditInputs();
-      buildPhases();
-      calculate();
+      render();
     });
 
-    root.addEventListener(&#x27;input&#x27;, (event) =&gt; {
-      if (event.target.matches(&#x27;[data-credit-index], [data-caller-credit], [data-phase-field]&#x27;)) calculate();
-    });
+    creditInputsRoot.addEventListener(&#x27;input&#x27;, render);
+    creditInputsRoot.addEventListener(&#x27;change&#x27;, render);
 
-    root.addEventListener(&#x27;change&#x27;, (event) =&gt; {
-      if (event.target.matches(&#x27;[data-credit-index], [data-caller-credit], [data-phase-field]&#x27;)) calculate();
-    });
-
-    addPhaseButton.addEventListener(&#x27;click&#x27;, () =&gt; {
-      capturePhases();
-      if (phases.length &gt;= 6) return;
-      const previous = phases.at(-1) || { minutes: 5, children: 1, parents: 0, video: 0 };
-      phases.push({ ...previous, minutes: 5 });
-      buildPhases();
-      calculate();
-    });
-
-    phasesRoot.addEventListener(&#x27;click&#x27;, (event) =&gt; {
-      const button = event.target.closest(&#x27;[data-remove-phase]&#x27;);
-      if (!button || phases.length &lt;= 1) return;
-      capturePhases();
-      phases.splice(Number(button.dataset.removePhase), 1);
-      buildPhases();
-      calculate();
-    });
-
-    invitedWrap.hidden = false;
     buildCreditInputs();
-    buildPhases();
-    calculate();
+    render();
   })();
 &lt;/script&gt;
 

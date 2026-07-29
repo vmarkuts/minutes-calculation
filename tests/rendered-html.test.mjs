@@ -34,7 +34,7 @@ test("redirects the app root to the calculator", async () => {
   );
 });
 
-test("publishes the interval calculator with its security boundary", async () => {
+test("publishes the simple calculator with its security boundary", async () => {
   const html = await readFile(
     new URL("public/call-credit-calculator.html", projectRoot),
     "utf8",
@@ -42,10 +42,12 @@ test("publishes the interval calculator with its security boundary", async () =>
 
   assert.match(html, /Content-Security-Policy/);
   assert.match(html, /<iframe sandbox="allow-scripts"/);
-  assert.match(html, /Children invited/);
-  assert.match(html, /Call phases/);
-  assert.match(html, /Connected children/);
-  assert.match(html, /Connected parents/);
+  assert.match(html, /Children on the call/);
+  assert.match(html, /Parents on the call/);
+  assert.match(html, /id=&quot;lcsc-children&quot; type=&quot;range&quot;/);
+  assert.match(html, /id=&quot;lcsc-parents&quot; type=&quot;range&quot;/);
+  assert.match(html, /id=&quot;lcsc-duration&quot; type=&quot;range&quot;/);
+  assert.doesNotMatch(html, /Call phases/);
   assert.doesNotMatch(html, /Children charged/);
 });
 

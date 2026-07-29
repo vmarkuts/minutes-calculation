@@ -5,12 +5,10 @@ shared.
 
 ## Billing model
 
-- Invited children form the family-call billing pool.
+- Every selected child is treated as connected for the whole call.
 - Only children with credits receive a positive billing share.
 - Their shares are fixed from the balances available before the call.
-- Connected children and parents determine consumption during each call phase.
-- Joining, leaving, reconnecting, or changing video usage can be represented by
-  adding another phase.
+- Connected children and parents determine the per-minute consumption rate.
 - Parents increase consumption but do not pay for an internal family call.
 
 ## Files
